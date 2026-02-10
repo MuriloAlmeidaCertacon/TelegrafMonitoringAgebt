@@ -1,86 +1,103 @@
 {
-    "metrics": [
-        {
-            "name": "system",
-            "tags": {
-                "env": "dev",
-                "instance": "192.168.0.39",
-                "host": "CERTA0282"
-            },
-            "fields": {
-                "load1": 0,
-                "load5": 0,
-                "load15": 0
-            },
-            "timestamp": "2024-01-01T00:00:00Z"
-        },
-        {
-            "name": "cpu",
-            "tags": {
-                "cpu": "cpu-total",
-                "env": "dev",
-                "instance": "192.168.0.39",
-                "host": "CERTA0282"
-            },
-            "fields": {
-                "usage_iowait": 0,
-                "usage_idle": 0,
-                "usage_active": 0
-            },
-            "timestamp": "2024-01-01T00:00:00Z"
-        },
-        {
-            "name": "mem",
-            "tags": {
-                "env": "dev",
-                "instance": "192.168.0.39",
-                "host": "CERTA0282"
-            },
-            "fields": {
-                "total": 16777216,
-                "available": 8388608,
-                "used": 8388608,
-                "free": 0,
-                "used_percent": 50.0,
-                "available_percent": 50.0,
-                "swap_cached": 0,
-                "swap_free": 0,
-                "swap_total": 0
-            },
-            "timestamp": "2024-01-01T00:00:00Z"
-        },
-        {
-            "name": "disk",
-            "tags": {
-                "env": "dev",
-                "instance": "192.168.0.39",
-                "host": "CERTA0282"
-            },
-            "fields": {
-                "total": 104857600,
-                "free": 52428800,
-                "used": 52428800,
-                "used_percent": 50.0
-            },
-            "timestamp": "2024-01-01T00:00:00Z"
-        },
-        {
-            "name": "net",
-            "tags": {
-                "env": "dev",
-                "instance": "192.168.0.39",
-                "host": "CERTA0282"
-            },
-            "fields": {
-                "bytes_sent": 123,
-                "bytes_recv": 456,
-                "drop_in": 4,
-                "drop_out": 1,
-                "err_in": 0,
-                "err_out": 0
-            },
-            "timestamp": "2024-01-01T00:00:00Z"
-        },
-        {}
-    ]
+   "metrics":[
+      {
+         "fields":{
+            "load1":0.5880901611459051,
+            "load15":0.17769931376303558,
+            "load5":0.3567108349720339
+         },
+         "name":"system",
+         "tags":{
+            "env":"dev",
+            "host":"CERTA0282",
+            "instance":"CERTA022"
+         },
+         "timestamp":1770737800
+      },
+      {
+         "fields":{
+            "usage_idle":77.69821637807577,
+            "usage_iowait":0
+         },
+         "name":"cpu",
+         "tags":{
+            "cpu":"cpu-total",
+            "env":"dev",
+            "host":"CERTA0282",
+            "instance":"CERTA022"
+         },
+         "timestamp":1770737800
+      },
+      {
+         "fields":{
+            "available":2863460352,
+            "available_percent":16.994538601000876,
+            "total":16849297408,
+            "used":13985837056,
+            "used_percent":83.00546139899913
+         },
+         "name":"mem",
+         "tags":{
+            "env":"dev",
+            "host":"CERTA0282",
+            "instance":"CERTA022"
+         },
+         "timestamp":1770737800
+      },
+      {
+         "fields":{
+            "free":28195856384,
+            "total":254987464704,
+            "used":226791608320,
+            "used_percent":88.94225784129
+         },
+         "name":"disk",
+         "tags":{
+            "device":"C:",
+            "env":"dev",
+            "fstype":"NTFS",
+            "host":"CERTA0282",
+            "instance":"CERTA022",
+            "mode":"rw",
+            "path":"\\C:"
+         },
+         "timestamp":1770737800
+      },
+      {
+         "fields":{
+            "bytes_recv":4325301,
+            "bytes_sent":229447852,
+            "drop_in":0,
+            "drop_out":0,
+            "err_in":0,
+            "err_out":0
+         },
+         "name":"net",
+         "tags":{
+            "env":"dev",
+            "host":"CERTA0282",
+            "instance":"CERTA022",
+            "interface":"vEthernet (WSL (Hyper-V firewall))"
+         },
+         "timestamp":1770737800
+      },
+      {
+         "fields":{
+            "bytes_recv":367979539,
+            "bytes_sent":129608987,
+            "drop_in":0,
+            "drop_out":2,
+            "err_in":0,
+            "err_out":0
+         },
+         "name":"net",
+         "tags":{
+            "env":"dev",
+            "host":"CERTA0282",
+            "instance":"CERTA022",
+            "interface":"Ethernet 2"
+         },
+         "timestamp":1770737800
+      }
+   ]
 }
