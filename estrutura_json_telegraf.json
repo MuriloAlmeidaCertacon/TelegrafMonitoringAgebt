@@ -1,0 +1,86 @@
+{
+    "metrics": [
+        {
+            "name": "system",
+            "tags": {
+                "env": "dev",
+                "instance": "192.168.0.39",
+                "host": "CERTA0282"
+            },
+            "fields": {
+                "load1": 0,
+                "load5": 0,
+                "load15": 0
+            },
+            "timestamp": "2024-01-01T00:00:00Z"
+        },
+        {
+            "name": "cpu",
+            "tags": {
+                "cpu": "cpu-total",
+                "env": "dev",
+                "instance": "192.168.0.39",
+                "host": "CERTA0282"
+            },
+            "fields": {
+                "usage_iowait": 0,
+                "usage_idle": 0,
+                "usage_active": 0
+            },
+            "timestamp": "2024-01-01T00:00:00Z"
+        },
+        {
+            "name": "mem",
+            "tags": {
+                "env": "dev",
+                "instance": "192.168.0.39",
+                "host": "CERTA0282"
+            },
+            "fields": {
+                "total": 16777216,
+                "available": 8388608,
+                "used": 8388608,
+                "free": 0,
+                "used_percent": 50.0,
+                "available_percent": 50.0,
+                "swap_cached": 0,
+                "swap_free": 0,
+                "swap_total": 0
+            },
+            "timestamp": "2024-01-01T00:00:00Z"
+        },
+        {
+            "name": "disk",
+            "tags": {
+                "env": "dev",
+                "instance": "192.168.0.39",
+                "host": "CERTA0282"
+            },
+            "fields": {
+                "total": 104857600,
+                "free": 52428800,
+                "used": 52428800,
+                "used_percent": 50.0
+            },
+            "timestamp": "2024-01-01T00:00:00Z"
+        },
+        {
+            "name": "net",
+            "tags": {
+                "env": "dev",
+                "instance": "192.168.0.39",
+                "host": "CERTA0282"
+            },
+            "fields": {
+                "bytes_sent": 123,
+                "bytes_recv": 456,
+                "drop_in": 4,
+                "drop_out": 1,
+                "err_in": 0,
+                "err_out": 0
+            },
+            "timestamp": "2024-01-01T00:00:00Z"
+        },
+        {}
+    ]
+}
